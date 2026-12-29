@@ -2,7 +2,7 @@
 
 An end-to-end, multi-agent data lake assistant built with **Python, LangChain, LangGraph, Amazon S3, and Tavily**.
 
-<img src = "Architecture.png" alt="Architecture Diagram" width="600">
+<img src = "C:\Users\ESWAR\Downloads\Architecture (2).png" alt="Architecture Diagram" width="600">
 
 ## Features
 
